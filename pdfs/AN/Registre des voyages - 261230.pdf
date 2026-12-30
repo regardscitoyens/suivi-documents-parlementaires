@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<title>Site en cours de maintenance</title>
+<meta charset="UTF-8">
+<meta content="IE=edge,chrome=1" http-equiv="X-UA-Compatible">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<meta content="" name="description">
+<style>
+.holder{
+width: 480px;
+text-align: center;
+margin: 0 auto;
+padding-top: 120px;
+}
+</style>
+</head>
+<body>
+<div class="holder">
+<img src="/logo.png" style="width:250px;" /> 
+<h1><span class="tbl">Le site est actuellement en maintenance</span></h1>
+<br />
+</div>
+</body>
+</html>
